@@ -246,7 +246,9 @@ const Contact = () => {
 
                 {/* WhatsApp Card */}
                 <motion.a
-                  href="https://wa.me/918605720415"
+                  href={`https://wa.me/918605720415?text=${encodeURIComponent(
+                    'Hey Pritish! I visited your portfolio website and would like to connect with you.'
+                  )}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="channel-card wa-card"
@@ -280,7 +282,7 @@ const Contact = () => {
                   <div className="channel-details">
                     <span className="channel-label">Location & Timezone</span>
                     <span className="channel-value">Pune, Maharashtra, India</span>
-                    <span className="sub-timezone">IST (UTC+5:30) • Open to Global Remote Work</span>
+                    <span className="sub-timezone">IST (UTC+5:30) • Open to Work</span>
                   </div>
                 </motion.div>
               </div>
@@ -502,19 +504,6 @@ const Contact = () => {
                       Thank you, <strong>{formData.name}</strong>. Your message regarding{' '}
                       <strong>{formData.projectTypes.join(', ') || 'General Inquiry'}</strong> has been sent directly to Pritish's inbox.
                     </p>
-
-                    <div className="success-eta-card">
-                      <div className="eta-icon-box">
-                        <i className="fas fa-clock"></i>
-                      </div>
-                      <div className="eta-text-wrap">
-                        <span className="eta-title">Expected Response Time</span>
-                        <span className="eta-desc">
-                          You will receive a reply within <strong>24 to 48 hours</strong>
-                          <span className="working-days-pill">Working Days: Mon – Fri</span>
-                        </span>
-                      </div>
-                    </div>
 
                     <div className="success-fallback-actions">
                       <a

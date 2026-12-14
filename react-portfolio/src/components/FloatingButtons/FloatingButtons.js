@@ -2,6 +2,10 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import './FloatingButtons.css';
 
+const WHATSAPP_DEFAULT_MESSAGE =
+  'Hey Pritish! I visited your portfolio website and would like to connect with you.';
+const WHATSAPP_URL = `https://wa.me/918605720415?text=${encodeURIComponent(WHATSAPP_DEFAULT_MESSAGE)}`;
+
 const FloatingButtons = () => {
   return (
     <>
@@ -18,7 +22,7 @@ const FloatingButtons = () => {
         </div>
 
         <a
-          href="https://wa.me/918605720415"
+          href={WHATSAPP_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="floating-action-btn whatsapp-btn"
