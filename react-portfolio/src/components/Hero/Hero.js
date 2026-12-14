@@ -183,7 +183,15 @@ const Hero = () => {
             {/* Photo Card */}
             <div className="photo-card">
               <div className="photo-card-border-glow"></div>
-              <img src="/images/pritish-photo.jpg" alt="Pritish Jadhav - Full Stack Developer" className="profile-photo" />
+              <img
+                src="/images/pritish-photo.jpg"
+                alt="Pritish Jadhav - Full Stack Developer and Software Developer"
+                className="profile-photo"
+                width="300"
+                height="380"
+                loading="eager"
+                decoding="async"
+              />
               <div className="photo-scan-line"></div>
               <div className="photo-vignette"></div>
 

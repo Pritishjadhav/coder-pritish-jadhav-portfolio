@@ -53,7 +53,7 @@ const Hexagon = ({ skill, index }) => {
         <div className="hex-inner">
           <div className="hex-content">
             <div className="hex-glow"></div>
-            <img src={skill.logo} alt={skill.name} className="hex-logo" />
+            <img src={skill.logo} alt={`${skill.name} logo`} className="hex-logo" loading="lazy" decoding="async" />
             <span className="hex-name">{skill.name}</span>
           </div>
         </div>

@@ -23,12 +23,14 @@ function App() {
     <VirtualMouseProvider>
       <div className="App">
         <Navbar />
-        <Hero />
-        <About />
-        <Experience />
-        <Education />
-        <Skills />
-        <Contact />
+        <main>
+          <Hero />
+          <About />
+          <Experience />
+          <Education />
+          <Skills />
+          <Contact />
+        </main>
         <Footer />
         <FloatingButtons />
         <VirtualTrackpad />
