@@ -1,6 +1,7 @@
 import React, { useRef, useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useVirtualMouse } from './VirtualMouseContext';
+import Icon from '../Icon/Icon';
 import './VirtualTrackpad.css';
 
 const VirtualTrackpad = () => {
@@ -397,12 +398,12 @@ const VirtualTrackpad = () => {
                   title="Toggle Cursor Speed"
                   aria-label={`Cursor sensitivity ${sensitivity}x`}
                 >
-                  <i className="fas fa-gauge-high"></i>
+                  <Icon name="fas fa-gauge-high" />
                   <span>{sensitivity}x</span>
                 </button>
 
                 <div className="trackpad-gesture-hint" title="Scroll gesture guide">
-                  <i className="fas fa-hand-peace"></i>
+                  <Icon name="fas fa-hand-peace" />
                   <span>2-Finger Scroll</span>
                 </div>
 
@@ -413,7 +414,7 @@ const VirtualTrackpad = () => {
                   title="Hide Trackpad"
                   aria-label="Close Trackpad"
                 >
-                  <i className="fas fa-times"></i>
+                  <Icon name="fas fa-times" />
                 </button>
               </div>
             </div>
@@ -430,15 +431,15 @@ const VirtualTrackpad = () => {
 
               {/* Center crosshair watermark */}
               <div className="trackpad-center-mark">
-                <i className="fas fa-arrow-pointer mark-icon"></i>
+                <Icon name="fas fa-arrow-pointer" className="mark-icon" />
                 <span className="mark-label">DRAG TO MOVE • TAP TO CLICK</span>
               </div>
 
               {/* Right Edge 1-Finger Scroll Strip */}
               <div className="trackpad-edge-scroll-strip" aria-hidden="true">
-                <i className="fas fa-chevron-up scroll-arrow"></i>
+                <Icon name="fas fa-chevron-up" className="scroll-arrow" />
                 <span className="scroll-label">SCROLL</span>
-                <i className="fas fa-chevron-down scroll-arrow"></i>
+                <Icon name="fas fa-chevron-down" className="scroll-arrow" />
               </div>
 
               {/* Visual touch ripple underneath user's finger */}
@@ -465,7 +466,7 @@ const VirtualTrackpad = () => {
                 whileTap={{ scale: 0.97 }}
                 aria-label="Primary Left Click at cursor position"
               >
-                <i className="fas fa-computer-mouse"></i>
+                <Icon name="fas fa-computer-mouse" />
                 <span>LEFT CLICK</span>
               </motion.button>
 

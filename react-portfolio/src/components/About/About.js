@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import Icon from '../Icon/Icon';
 import './About.css';
 
 const About = () => {
@@ -49,7 +50,7 @@ const About = () => {
 
               <div className="avatar-glass-card">
                 <div className="avatar-inner">
-                  <i className="fas fa-user-astronaut massive-avatar-icon"></i>
+                  <Icon name="fas fa-user-astronaut" className="massive-avatar-icon" />
                 </div>
                 <div className="scan-line"></div>
               </div>
@@ -75,7 +76,7 @@ const About = () => {
             {/* Header Identity */}
             <motion.div className="identity-header" variants={fadeUp}>
               <div className="cyber-label text-pink-500">
-                <i className="fas fa-fingerprint"></i> IDENTITY LOG
+                <Icon name="fas fa-fingerprint" /> IDENTITY LOG
               </div>
               <h2 className="glitch-title" data-text="Pritish Jadhav">
                 Pritish Jadhav
@@ -113,7 +114,7 @@ const About = () => {
                     whileHover={{ scale: 1.05, y: -5 }}
                   >
                     <div className={`dir-icon bg-${dir.color}`}>
-                      <i className={`fas ${dir.icon}`}></i>
+                      <Icon name={`fas ${dir.icon}`} />
                     </div>
                     <span className="dir-title">{dir.title}</span>
                   </motion.div>

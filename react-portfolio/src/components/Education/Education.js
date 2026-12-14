@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
+import Icon from '../Icon/Icon';
 import './Education.css';
 
 const educationData = [
@@ -139,7 +140,7 @@ const TiltCard = ({ data }) => {
               transition={{ delay: 0.2 + (idx * 0.1) }}
             >
               <div className="check-icon-wrapper">
-                <i className="fas fa-check-circle"></i>
+                <Icon name="fas fa-check-circle" />
               </div>
               <span>{detail}</span>
             </motion.li>

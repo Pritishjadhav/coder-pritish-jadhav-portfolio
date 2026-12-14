@@ -1,22 +1,46 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, Suspense, lazy } from 'react';
 import Navbar from './components/Navbar/Navbar';
 import Hero from './components/Hero/Hero';
-import About from './components/About/About';
-import Experience from './components/Experience/Experience';
-import Education from './components/Education/Education';
-import Skills from './components/Skills/Skills';
-import Contact from './components/Contact/Contact';
-import Footer from './components/Footer/Footer';
 import FloatingButtons from './components/FloatingButtons/FloatingButtons';
 import { VirtualMouseProvider } from './components/VirtualTrackpad/VirtualMouseContext';
-import VirtualTrackpad from './components/VirtualTrackpad/VirtualTrackpad';
 
 import './App.css';
 
+const About = lazy(() => import('./components/About/About'));
+const Experience = lazy(() => import('./components/Experience/Experience'));
+const Education = lazy(() => import('./components/Education/Education'));
+const Skills = lazy(() => import('./components/Skills/Skills'));
+const Contact = lazy(() => import('./components/Contact/Contact'));
+const Footer = lazy(() => import('./components/Footer/Footer'));
+const VirtualTrackpad = lazy(() => import('./components/VirtualTrackpad/VirtualTrackpad'));
+
+const SectionFallback = ({ id }) => (
+  <section id={id} style={{ minHeight: '100vh', background: '#050508' }} aria-hidden="true" />
+);
+
 function App() {
   useEffect(() => {
-    // Smooth scroll behavior
     document.documentElement.style.scrollBehavior = 'smooth';
+
+    // Preload below-the-fold chunks on first scroll or pointer interaction
+    let warmed = false;
+    const warmChunks = () => {
+      if (warmed) return;
+      warmed = true;
+      import('./components/About/About');
+      import('./components/Experience/Experience');
+      import('./components/Education/Education');
+      import('./components/Skills/Skills');
+      import('./components/Contact/Contact');
+      import('./components/Footer/Footer');
+    };
+
+    window.addEventListener('scroll', warmChunks, { passive: true, once: true });
+    window.addEventListener('pointerdown', warmChunks, { passive: true, once: true });
+    return () => {
+      window.removeEventListener('scroll', warmChunks);
+      window.removeEventListener('pointerdown', warmChunks);
+    };
   }, []);
 
   return (
@@ -25,15 +49,29 @@ function App() {
         <Navbar />
         <main>
           <Hero />
-          <About />
-          <Experience />
-          <Education />
-          <Skills />
-          <Contact />
+          <Suspense fallback={<SectionFallback id="about" />}>
+            <About />
+          </Suspense>
+          <Suspense fallback={<SectionFallback id="experience" />}>
+            <Experience />
+          </Suspense>
+          <Suspense fallback={<SectionFallback id="education" />}>
+            <Education />
+          </Suspense>
+          <Suspense fallback={<SectionFallback id="skills" />}>
+            <Skills />
+          </Suspense>
+          <Suspense fallback={<SectionFallback id="contact" />}>
+            <Contact />
+          </Suspense>
         </main>
-        <Footer />
+        <Suspense fallback={<footer style={{ minHeight: '420px', background: '#050505' }} aria-hidden="true" />}>
+          <Footer />
+        </Suspense>
         <FloatingButtons />
-        <VirtualTrackpad />
+        <Suspense fallback={null}>
+          <VirtualTrackpad />
+        </Suspense>
       </div>
     </VirtualMouseProvider>
   );

@@ -1,0 +1,22 @@
+# Pritish Jadhav
+
+> Portfolio of Pritish Jadhav — Full Stack Developer, Software Developer, Database Lead, and B.Tech Artificial Intelligence & Data Science student at Vishwakarma Institute of Technology (VIT), Pune, India.
+
+## Overview
+Pritish Jadhav builds scalable web applications, data-driven systems, and database architectures using React, Node.js, TypeScript, Python, PostgreSQL, MongoDB, MySQL, Docker, and AWS. He serves as Database Lead at CodeChef VIT Pune Chapter (2024 – Present).
+
+## Portfolio Sections
+- [Home](https://www.pritishjadhav.in/#home): Hero introduction and overview of Full Stack Development, Data Science Architecture, DBA, and AI Engineering roles.
+- [About](https://www.pritishjadhav.in/#about): Biography, engineering philosophy, and core strengths at VIT Pune.
+- [Experience](https://www.pritishjadhav.in/#experience): Database Lead at CodeChef VIT Pune Chapter (PostgreSQL, Workflow Automation, Data Analytics).
+- [Education](https://www.pritishjadhav.in/#education): B.Tech in Artificial Intelligence & Data Science at Vishwakarma Institute of Technology, Pune (2024–2028) and Higher Secondary Education (PCM).
+- [Skills](https://www.pritishjadhav.in/#skills): Frontend, Backend, Database, DevOps, Cloud, and AI/ML technologies.
+- [Contact](https://www.pritishjadhav.in/#contact): Direct contact form, email, phone/WhatsApp, and social channels.
+
+## Official Profiles & Discovery
+- [Website](https://www.pritishjadhav.in/): Canonical portfolio homepage.
+- [GitHub](https://github.com/pritishjadhav): Open-source repositories and software projects.
+- [LinkedIn](https://www.linkedin.com/in/pritish-jadhav-205141339): Professional profile and experience.
+- [X (Twitter)](https://x.com/Pritish2006): Updates and technical posts.
+- [Instagram](https://www.instagram.com/jadhav_pritish_26): Personal social profile.
+- [XML Sitemap](https://www.pritishjadhav.in/sitemap.xml): Search engine sitemap.

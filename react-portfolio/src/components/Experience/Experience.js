@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import Icon from '../Icon/Icon';
 import './Experience.css';
 
 const Experience = () => {
@@ -37,7 +38,7 @@ const Experience = () => {
           variants={fadeUpVariant}
         >
           <div className="holographic-badge">
-            <i className="fas fa-satellite-dish blink"></i> LIVE TRANSMISSION
+            <Icon name="fas fa-satellite-dish" className="blink" /> LIVE TRANSMISSION
           </div>
           <h2 className="exp-mega-title">
             <span className="outline">CAREER</span> LOGS
@@ -75,7 +76,7 @@ const Experience = () => {
                 <div className="role-meta">
                   <div className="company-branding">
                     <div className="company-logo-3d">
-                      <i className="fas fa-cubes"></i>
+                      <Icon name="fas fa-cubes" />
                     </div>
                     <div>
                       <h3 className="company-name">CodeChef</h3>
@@ -83,7 +84,7 @@ const Experience = () => {
                     </div>
                   </div>
                   <div className="role-duration-cyber">
-                    <i className="far fa-clock"></i> 2024 - Present
+                    <Icon name="far fa-clock" /> 2024 - Present
                   </div>
                 </div>
 
@@ -93,15 +94,15 @@ const Experience = () => {
 
                 <ul className="responsibility-matrix">
                   <motion.li whileHover={{ x: 10 }} className="matrix-item">
-                    <i className="fas fa-caret-right text-purple-500"></i>
+                    <Icon name="fas fa-caret-right" className="text-purple-500" />
                     <p>Engineered and managed event databases for high-stakes competitive programming contests featuring <strong>500+ participants</strong>.</p>
                   </motion.li>
                   <motion.li whileHover={{ x: 10 }} className="matrix-item">
-                    <i className="fas fa-caret-right text-purple-500"></i>
+                    <Icon name="fas fa-caret-right" className="text-purple-500" />
                     <p>Built robust <strong>Workflow Automation</strong> funnels, reducing manual participant management data entry operations by over 70%.</p>
                   </motion.li>
                   <motion.li whileHover={{ x: 10 }} className="matrix-item">
-                    <i className="fas fa-caret-right text-purple-500"></i>
+                    <Icon name="fas fa-caret-right" className="text-purple-500" />
                     <p>Integrated performance tracking telemetry dashboards for real-time analytics and data-driven committee decisions.</p>
                   </motion.li>
                 </ul>
@@ -114,10 +115,10 @@ const Experience = () => {
 
                 <div className="ext-links">
                   <a href="https://www.linkedin.com/company/codechef-vitpune-chapter/" target="_blank" rel="noopener noreferrer" className="cyber-button ln-btn">
-                    <i className="fab fa-linkedin-in"></i> LinkedIn Interface
+                    <Icon name="fab fa-linkedin-in" /> LinkedIn Interface
                   </a>
                   <a href="https://www.instagram.com/codechefvitpune?igsh=MW14NW1ma2k2cXA0dA==" target="_blank" rel="noopener noreferrer" className="cyber-button ig-btn">
-                    <i className="fab fa-instagram"></i> Instagram Interface
+                    <Icon name="fab fa-instagram" /> Instagram Interface
                   </a>
                 </div>
               </div>

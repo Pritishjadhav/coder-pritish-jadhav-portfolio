@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import Icon from '../Icon/Icon';
 import './Skills.css';
 
 const skillsData = [
@@ -96,7 +97,7 @@ const Skills = () => {
           transition={{ duration: 0.8, type: "spring", bounce: 0.5 }}
         >
           <div className="circuit-badge">
-            <i className="fas fa-microchip"></i> <span>Core Stack</span>
+            <Icon name="fas fa-microchip" /> <span>Core Stack</span>
           </div>
           <h2 className="ultra-title" data-text="TECHNOLOGIES">
             TECHNOLOGIES

@@ -25,11 +25,12 @@
   height: 140%;
   pointer-events: none;
   z-index: 0;
+  overflow: hidden;
 }
 
 .starfield {
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  inset: -200px;
   background-image:
     radial-gradient(1px 1px at 20px 30px, #ffffff, rgba(0, 0, 0, 0)),
     radial-gradient(1px 1px at 40px 70px, #ffffff, rgba(0, 0, 0, 0)),
@@ -40,7 +41,8 @@
   background-repeat: repeat;
   background-size: 200px 200px;
   opacity: 0.3;
-  animation: driftStars 60s linear infinite;
+  animation: driftStars 20s linear infinite;
+  will-change: transform;
 }
 
 .nebula-glow {
@@ -55,11 +57,11 @@
 
 @keyframes driftStars {
   0% {
-    background-position: 0 0;
+    transform: translate3d(0, 0, 0);
   }
 
   100% {
-    background-position: -1000px 1000px;
+    transform: translate3d(-200px, 200px, 0);
   }
 }
 

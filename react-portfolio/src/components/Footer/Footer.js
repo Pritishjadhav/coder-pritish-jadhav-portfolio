@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import Icon from '../Icon/Icon';
 import './Footer.css';
 
 const Footer = () => {
@@ -87,21 +88,21 @@ const Footer = () => {
                 whileHover={{ scale: 1.05, x: 5 }}
                 className="comms-item"
               >
-                <i className="fas fa-envelope neon-icon purple"></i>
+                <Icon name="fas fa-envelope" className="neon-icon purple" />
                 <a href="mailto:pritishjadhav2006@gmail.com">pritishjadhav2006@gmail.com</a>
               </motion.li>
               <motion.li
                 whileHover={{ scale: 1.05, x: 5 }}
                 className="comms-item"
               >
-                <i className="fas fa-phone-alt neon-icon emerald"></i>
+                <Icon name="fas fa-phone-alt" className="neon-icon emerald" />
                 <a href="tel:+918605720415">+91 86057 20415</a>
               </motion.li>
               <motion.li
                 whileHover={{ scale: 1.05, x: 5 }}
                 className="comms-item"
               >
-                <i className="fas fa-map-marker-alt neon-icon blue"></i>
+                <Icon name="fas fa-map-marker-alt" className="neon-icon blue" />
                 <span>Pune, Maharashtra, India</span>
               </motion.li>
             </ul>
@@ -115,17 +116,17 @@ const Footer = () => {
           </div>
 
           <div className="social-reactor">
-            <a href="https://www.linkedin.com/in/pritish-jadhav-205141339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" className="reactor-node" title="LinkedIn">
-              <i className="fab fa-linkedin-in"></i>
+            <a href="https://www.linkedin.com/in/pritish-jadhav-205141339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" className="reactor-node" title="LinkedIn" aria-label="LinkedIn">
+              <Icon name="fab fa-linkedin-in" />
             </a>
-            <a href="https://github.com/pritishjadhav" target="_blank" rel="noopener noreferrer" className="reactor-node" title="GitHub">
-              <i className="fab fa-github"></i>
+            <a href="https://github.com/pritishjadhav" target="_blank" rel="noopener noreferrer" className="reactor-node" title="GitHub" aria-label="GitHub">
+              <Icon name="fab fa-github" />
             </a>
-            <a href="https://x.com/Pritish2006" target="_blank" rel="noopener noreferrer" className="reactor-node" title="Twitter">
-              <svg viewBox="0 0 24 24" fill="currentColor" style={{ width: '20px', height: '20px' }}><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <a href="https://x.com/Pritish2006" target="_blank" rel="noopener noreferrer" className="reactor-node" title="Twitter" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor" style={{ width: '20px', height: '20px' }} aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <a href="https://www.instagram.com/jadhav_pritish_26?igsh=aDNmY2ZzdGk4aTVz" target="_blank" rel="noopener noreferrer" className="reactor-node" title="Instagram">
-              <i className="fab fa-instagram"></i>
+            <a href="https://www.instagram.com/jadhav_pritish_26?igsh=aDNmY2ZzdGk4aTVz" target="_blank" rel="noopener noreferrer" className="reactor-node" title="Instagram" aria-label="Instagram">
+              <Icon name="fab fa-instagram" />
             </a>
           </div>
         </div>

@@ -369,7 +369,7 @@
   font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: #64748b;
+  color: #94a3b8;
   margin-bottom: 3px;
 }
 
@@ -450,7 +450,7 @@
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 2px;
-  color: #64748b;
+  color: #94a3b8;
   margin-bottom: 1rem;
 }
 
@@ -622,7 +622,7 @@
 .input-icon {
   position: absolute;
   left: 16px;
-  color: #64748b;
+  color: #94a3b8;
   font-size: 0.95rem;
   pointer-events: none;
   transition: color 0.3s ease;

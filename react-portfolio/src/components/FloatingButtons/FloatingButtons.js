@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import Icon from '../Icon/Icon';
 import './FloatingButtons.css';
 
 const WHATSAPP_DEFAULT_MESSAGE =
@@ -30,7 +31,7 @@ const FloatingButtons = () => {
         >
           <div className="btn-ambient-pulse whatsapp-pulse"></div>
           <div className="btn-icon-box">
-            <i className="fab fa-whatsapp"></i>
+            <Icon name="fab fa-whatsapp" />
           </div>
           <span className="status-beacon whatsapp-beacon">
             <span className="beacon-ping"></span>
@@ -58,7 +59,7 @@ const FloatingButtons = () => {
         >
           <div className="btn-ambient-pulse email-pulse"></div>
           <div className="btn-icon-box">
-            <i className="fas fa-envelope"></i>
+            <Icon name="fas fa-envelope" />
           </div>
           <span className="status-beacon email-beacon">
             <span className="beacon-ping"></span>

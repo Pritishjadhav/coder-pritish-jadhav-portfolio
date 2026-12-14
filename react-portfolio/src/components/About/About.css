@@ -126,8 +126,17 @@
   filter: drop-shadow(0 0 10px rgba(236, 72, 153, 0.5));
 }
 
-/* Scanning Line Effect Inside Avatar */
+/* Scanning Line Effect Inside Avatar (GPU-composited) */
 .scan-line {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  animation: scanAvatar 3s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.scan-line::before {
+  content: '';
   position: absolute;
   top: 0;
   left: 0;
@@ -136,25 +145,24 @@
   background: #ec4899;
   box-shadow: 0 0 15px #ec4899;
   opacity: 0.5;
-  animation: scanAvatar 3s ease-in-out infinite;
 }
 
 @keyframes scanAvatar {
   0% {
-    top: -10%;
+    transform: translate3d(0, -10%, 0);
     opacity: 0;
   }
 
   10% {
-    opacity: 0.5;
+    opacity: 1;
   }
 
   90% {
-    opacity: 0.5;
+    opacity: 1;
   }
 
   100% {
-    top: 110%;
+    transform: translate3d(0, 100%, 0);
     opacity: 0;
   }
 }

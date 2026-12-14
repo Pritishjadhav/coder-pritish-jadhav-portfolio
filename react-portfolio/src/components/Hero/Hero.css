@@ -19,11 +19,13 @@
 /* ── Background Layer ───────────────────────────────────── */
 .hero-cyber-bg {
   position: absolute;
-  inset: -5%;
-  width: 110%;
-  height: 110%;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
   z-index: 0;
+  overflow: hidden;
+  contain: layout style paint;
 }
 
 .grid-floor {
@@ -80,6 +82,8 @@
   inset: 0;
   pointer-events: none;
   z-index: 1;
+  overflow: hidden;
+  contain: layout style paint;
 }
 
 .particle {
@@ -201,11 +205,9 @@
   font-weight: 900;
   letter-spacing: -2.5px;
   background: linear-gradient(135deg, #a855f7 0%, #ec4899 40%, #00d2ff 100%);
-  background-size: 200% 200%;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: gradShift 6s ease infinite;
 }
 
 .name-bottom-wrap {
@@ -218,25 +220,9 @@
   font-weight: 900;
   letter-spacing: -2.5px;
   background: linear-gradient(135deg, #a855f7 0%, #ec4899 40%, #00d2ff 100%);
-  background-size: 200% 200%;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: gradShift 6s ease infinite;
-}
-
-@keyframes gradShift {
-  0% {
-    background-position: 0% 50%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-
-  100% {
-    background-position: 0% 50%;
-  }
 }
 
 .name-underline {
@@ -247,16 +233,17 @@
   height: 3px;
   background: linear-gradient(90deg, #a855f7, #00d2ff);
   border-radius: 2px;
+  box-shadow: 0 0 14px rgba(168, 85, 247, 0.75);
   animation: underlineGlow 3s ease infinite alternate;
 }
 
 @keyframes underlineGlow {
   from {
-    box-shadow: 0 0 8px rgba(168, 85, 247, 0.8);
+    opacity: 0.7;
   }
 
   to {
-    box-shadow: 0 0 20px rgba(0, 210, 255, 0.8);
+    opacity: 1;
   }
 }
 
@@ -269,6 +256,8 @@
   font-size: 1.2rem;
   font-weight: 600;
   margin-top: 0.3rem;
+  min-height: 2.2rem;
+  line-height: 1.5;
 }
 
 .tw-prefix,
@@ -303,7 +292,7 @@
 /* Description */
 .hero-description {
   font-size: 1.05rem;
-  color: #6b7280;
+  color: #9ca3af;
   line-height: 1.8;
   max-width: 560px;
 }
@@ -324,7 +313,6 @@
   padding: 0.85rem 2rem;
   border-radius: 8px;
   background: linear-gradient(135deg, #7c3aed, #a855f7, #ec4899);
-  background-size: 200% 200%;
   color: #fff;
   font-weight: 700;
   font-size: 0.88rem;
@@ -334,21 +322,6 @@
   overflow: hidden;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   box-shadow: 0 8px 25px rgba(168, 85, 247, 0.4);
-  animation: btnGradAnim 4s ease infinite;
-}
-
-@keyframes btnGradAnim {
-  0% {
-    background-position: 0% 50%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-
-  100% {
-    background-position: 0% 50%;
-  }
 }
 
 .btn-primary-hero:hover {
@@ -359,21 +332,22 @@
 .btn-shine {
   position: absolute;
   top: 0;
-  left: -60%;
+  left: 0;
   width: 40%;
   height: 100%;
   background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
-  transform: skewX(-20deg);
+  transform: translate3d(-150%, 0, 0) skewX(-20deg);
   animation: btnShine 3.5s ease infinite;
+  will-change: transform;
 }
 
 @keyframes btnShine {
   0% {
-    left: -60%;
+    transform: translate3d(-150%, 0, 0) skewX(-20deg);
   }
 
   100% {
-    left: 130%;
+    transform: translate3d(380%, 0, 0) skewX(-20deg);
   }
 }
 
@@ -413,7 +387,7 @@
 .social-label {
   font-size: 0.65rem;
   font-weight: 700;
-  color: #6b7280;
+  color: #9ca3af;
   letter-spacing: 2px;
   white-space: nowrap;
 }
@@ -557,18 +531,17 @@
   border-radius: 25px;
   background: linear-gradient(135deg, rgba(168, 85, 247, 0.6), rgba(0, 210, 255, 0.3), rgba(236, 72, 153, 0.4));
   z-index: -1;
+  filter: blur(1px);
   animation: borderGlow 4s ease infinite alternate;
 }
 
 @keyframes borderGlow {
   from {
     opacity: 0.6;
-    filter: blur(0px);
   }
 
   to {
     opacity: 1;
-    filter: blur(2px);
   }
 }
 
@@ -576,11 +549,18 @@
   box-shadow: 0 0 60px rgba(168, 85, 247, 0.35), 0 30px 60px rgba(0, 0, 0, 0.5);
 }
 
+.profile-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .profile-photo {
   width: 100%;
   height: 100%;
   object-fit: cover;
   border-radius: 24px;
+  display: block;
   filter: contrast(1.05) brightness(0.95) saturate(1.1);
   transition: transform 0.5s ease, filter 0.4s ease;
 }
@@ -590,8 +570,18 @@
   filter: contrast(1.1) brightness(1.05) saturate(1.2);
 }
 
-/* Scan Line */
+/* Scan Line (GPU-composited transform avoids CLS) */
 .photo-scan-line {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  animation: scanDown 5s ease-in-out infinite;
+  z-index: 10;
+  will-change: transform, opacity;
+}
+
+.photo-scan-line::before {
+  content: '';
   position: absolute;
   top: 0;
   left: 0;
@@ -599,15 +589,12 @@
   height: 2px;
   background: linear-gradient(90deg, transparent, rgba(0, 210, 255, 0.8), transparent);
   box-shadow: 0 0 10px rgba(0, 210, 255, 0.6);
-  animation: scanDown 5s ease-in-out infinite;
-  z-index: 10;
 }
 
 @keyframes scanDown {
-
   0%,
   100% {
-    top: 0%;
+    transform: translate3d(0, 0%, 0);
     opacity: 0;
   }
 
@@ -620,7 +607,7 @@
   }
 
   99% {
-    top: 100%;
+    transform: translate3d(0, 100%, 0);
     opacity: 0;
   }
 }
@@ -804,7 +791,7 @@
 
 .stat-lbl {
   font-size: 0.72rem;
-  color: #6b7280;
+  color: #9ca3af;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 1.5px;
@@ -906,7 +893,9 @@
   }
 
   .typewriter-block {
-    font-size: 1rem;
+    font-size: 0.95rem;
+    min-height: 2rem;
+    white-space: nowrap;
   }
 
   .hero-description {

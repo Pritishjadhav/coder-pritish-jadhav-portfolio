@@ -37,14 +37,30 @@
     <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png">
 
     <!-- Resource Hints & LCP Preload -->
-    <link rel="preload" as="image" href="%PUBLIC_URL%/images/pritish-photo.jpg">
+    <link
+      rel="preload"
+      as="image"
+      href="%PUBLIC_URL%/images/pritish-photo-480.webp"
+      imagesrcset="%PUBLIC_URL%/images/pritish-photo-480.webp 480w, %PUBLIC_URL%/images/pritish-photo-640.webp 640w"
+      imagesizes="(max-width: 768px) 240px, 300px"
+      fetchpriority="high"
+    >
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+      rel="stylesheet"
+      data-async-font
+      media="print"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap"
+    >
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap"
+      >
+    </noscript>
 
     <!-- Structured Data (Person, ProfilePage, WebSite) -->
     <script type="application/ld+json">
@@ -72,7 +88,7 @@
             "url": "https://www.pritishjadhav.in/",
             "name": "Pritish Jadhav | Full Stack Developer & Portfolio",
             "description": "Portfolio of Pritish Jadhav showcasing full stack web development, database architecture, and AI engineering work.",
-            "dateModified": "2026-12-14T20:07:08+05:30",
+            "dateModified": "2026-12-14T21:03:45+05:30",
             "inLanguage": "en-IN",
             "isPartOf": {
               "@id": "https://www.pritishjadhav.in/#website"

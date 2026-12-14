@@ -1,3 +1,30 @@
+/* Inline SVG icon wrapper preserving Font Awesome <i> sizing & color rules */
+.fa-svg {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-style: normal;
+  line-height: 1;
+  vertical-align: -0.125em;
+}
+
+.fa-svg svg {
+  width: 1em;
+  height: 1em;
+  display: block;
+  fill: currentColor;
+}
+
+.fa-svg.fa-spin svg {
+  animation: faSvgSpin 1s linear infinite;
+}
+
+@keyframes faSvgSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 * {
   margin: 0;
   padding: 0;

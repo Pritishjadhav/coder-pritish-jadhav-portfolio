@@ -1,5 +1,6 @@
 import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence, useScroll, useTransform, useSpring } from 'framer-motion';
+import Icon from '../Icon/Icon';
 import './Contact.css';
 
 const Contact = () => {
@@ -163,7 +164,7 @@ const Contact = () => {
         animate={{ y: [7, -7, 7] }}
         transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut", delay: 0.6 }}
       >
-        <i className="fas fa-satellite-dish blink-fast"></i>
+        <Icon name="fas fa-satellite-dish" className="blink-fast" />
         <span>DIRECT & SECURE DISPATCH</span>
       </motion.div>
 
@@ -202,7 +203,7 @@ const Contact = () => {
           >
             <div className="panel-inner-card">
               <div className="panel-top-badge">
-                <i className="fas fa-bolt"></i> DIRECT COMMUNICATIONS
+                <Icon name="fas fa-bolt" /> DIRECT COMMUNICATIONS
               </div>
 
               <h3 className="panel-title">Get in Touch Directly</h3>
@@ -221,7 +222,7 @@ const Contact = () => {
                   transition={{ type: "spring", stiffness: 350, damping: 20 }}
                 >
                   <div className="channel-icon-wrapper">
-                    <i className="fas fa-envelope"></i>
+                    <Icon name="fas fa-envelope" />
                   </div>
                   <div className="channel-details">
                     <span className="channel-label">Email Address</span>
@@ -239,7 +240,7 @@ const Contact = () => {
                     title="Copy Email"
                     aria-label="Copy Email"
                   >
-                    <i className={`fas ${copiedEmail ? 'fa-check' : 'fa-copy'}`}></i>
+                    <Icon name={`fas ${copiedEmail ? 'fa-check' : 'fa-copy'}`} />
                     <span>{copiedEmail ? 'Copied!' : 'Copy'}</span>
                   </button>
                 </motion.div>
@@ -257,7 +258,7 @@ const Contact = () => {
                   transition={{ type: "spring", stiffness: 350, damping: 20 }}
                 >
                   <div className="channel-icon-wrapper">
-                    <i className="fab fa-whatsapp"></i>
+                    <Icon name="fab fa-whatsapp" />
                   </div>
                   <div className="channel-details">
                     <span className="channel-label">WhatsApp & Call</span>
@@ -265,7 +266,7 @@ const Contact = () => {
                   </div>
                   <div className="channel-action-badge">
                     <span>Chat Now</span>
-                    <i className="fas fa-arrow-right"></i>
+                    <Icon name="fas fa-arrow-right" />
                   </div>
                 </motion.a>
 
@@ -277,7 +278,7 @@ const Contact = () => {
                   transition={{ type: "spring", stiffness: 350, damping: 20 }}
                 >
                   <div className="channel-icon-wrapper">
-                    <i className="fas fa-map-marker-alt"></i>
+                    <Icon name="fas fa-map-marker-alt" />
                   </div>
                   <div className="channel-details">
                     <span className="channel-label">Location & Timezone</span>
@@ -300,7 +301,7 @@ const Contact = () => {
                     whileHover={{ scale: 1.12, y: -4 }}
                     whileTap={{ scale: 0.95 }}
                   >
-                    <i className="fab fa-linkedin-in"></i>
+                    <Icon name="fab fa-linkedin-in" />
                     <span>LinkedIn</span>
                   </motion.a>
                   <motion.a
@@ -312,7 +313,7 @@ const Contact = () => {
                     whileHover={{ scale: 1.12, y: -4 }}
                     whileTap={{ scale: 0.95 }}
                   >
-                    <i className="fab fa-github"></i>
+                    <Icon name="fab fa-github" />
                     <span>GitHub</span>
                   </motion.a>
                   <motion.a
@@ -338,7 +339,7 @@ const Contact = () => {
                     whileHover={{ scale: 1.12, y: -4 }}
                     whileTap={{ scale: 0.95 }}
                   >
-                    <i className="fab fa-instagram"></i>
+                    <Icon name="fab fa-instagram" />
                     <span>Instagram</span>
                   </motion.a>
                 </div>
@@ -347,7 +348,7 @@ const Contact = () => {
               {/* Fast Response Guarantee */}
               <div className="response-guarantee">
                 <div className="guarantee-icon">
-                  <i className="fas fa-clock"></i>
+                  <Icon name="fas fa-clock" />
                 </div>
                 <span>Guaranteed Response: Typically within 24–48 hours</span>
               </div>
@@ -392,7 +393,7 @@ const Contact = () => {
                           Your Name <span className="req">*</span>
                         </label>
                         <div className="input-with-icon">
-                          <i className="far fa-user input-icon"></i>
+                          <Icon name="far fa-user" className="input-icon" />
                           <input
                             type="text"
                             id="name"
@@ -411,7 +412,7 @@ const Contact = () => {
                           Email Address <span className="req">*</span>
                         </label>
                         <div className="input-with-icon">
-                          <i className="far fa-envelope input-icon"></i>
+                          <Icon name="far fa-envelope" className="input-icon" />
                           <input
                             type="email"
                             id="email"
@@ -482,7 +483,7 @@ const Contact = () => {
                         {isSubmitting ? 'Transmitting...' : 'Send Message'}
                       </span>
                       <span className="btn-icon">
-                        <i className={isSubmitting ? "fas fa-spinner fa-spin" : "fas fa-paper-plane"}></i>
+                        <Icon name={isSubmitting ? "fas fa-spinner fa-spin" : "fas fa-paper-plane"} />
                       </span>
                       <div className="btn-light-sweep"></div>
                     </motion.button>
@@ -497,7 +498,7 @@ const Contact = () => {
                     transition={{ type: "spring", stiffness: 200, damping: 20 }}
                   >
                     <div className="success-icon-badge">
-                      <i className="fas fa-check-circle"></i>
+                      <Icon name="fas fa-check-circle" />
                     </div>
                     <h3 className="success-title">Message Sent Successfully!</h3>
                     <p className="success-message">
@@ -514,7 +515,7 @@ const Contact = () => {
                         rel="noopener noreferrer"
                         className="whatsapp-quick-reach"
                       >
-                        <i className="fab fa-whatsapp"></i> Also Notify on WhatsApp
+                        <Icon name="fab fa-whatsapp" /> Also Notify on WhatsApp
                       </a>
                       <button
                         type="button"
